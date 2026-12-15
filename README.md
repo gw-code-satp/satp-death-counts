@@ -1,6 +1,6 @@
 # SATP Death Counts
 
-Code, results and paper for "From Narratives to Numbers: Evaluating Automated Fatality Count Extraction for Conflict Event Data" (Teitelbaum, Shaik and Sharma, working paper). It compares fine-tuned sequence-to-sequence models and prompted LLMs at counting the deaths in reports of incidents in India's Maoist insurgency, from the South Asia Terrorism Portal (SATP).
+Code, results and paper for "From Narratives to Numbers: Evaluating Automated Fatality Count Extraction for Conflict Event Data" (Teitelbaum, working paper presented at the APSA Virtual Research Meeting, April 2026). It compares fine-tuned sequence-to-sequence models and prompted LLMs at counting the deaths in reports of incidents in India's Maoist insurgency, from the South Asia Terrorism Portal (SATP).
 
 ## Origin
 

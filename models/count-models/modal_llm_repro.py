@@ -9,7 +9,7 @@ The input files hold SATP text and stay outside the repository: the paper's own 
 llama3_8b_l4_{val,test}.csv from Drive (death-counts-rare-bin), which carry the report
 text, the hand count and the paper's prediction to compare against.
 
-    modal run models/count-models/modal_llm_repro.py --data ~/Documents/satp-production-models/deaths/paper-llm
+    modal run models/count-models/modal_llm_repro.py --data ~/Documents/gw-code-satp/data/satp-production-models/deaths/paper-llm
 Writes modal_llama3_8b_l4_{val,test}.csv next to the inputs and prints the comparison.
 Uses the Hugging Face token saved on this machine (Llama is gated) for this run only.
 

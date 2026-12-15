@@ -710,7 +710,7 @@ The parser analysis supports two conclusions. First, the model comparisons in th
 
 The figure below visualizes the bootstrap MAE distributions underlying the significance tests reported in the main text, showing effect sizes and uncertainty that the bold and dagger notation in the main tables summarizes but does not display directly.
 
-![Bootstrap MAE comparisons across seq2seq and LLM model families.](../../presentations/extraction-models-pssi/images/death-counts/bootstrap_mae_combined.png)
+![Bootstrap MAE comparisons across seq2seq and LLM model families.](data-viz/images/bootstrap_mae_combined.png)
 
 ```{=tex}
 \newpage

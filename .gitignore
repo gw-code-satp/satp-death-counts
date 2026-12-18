@@ -17,3 +17,7 @@ __pycache__/
 .RData
 .Ruserdata
 .DS_Store
+
+# GTD: START licence, not redistributable (see data/gtd/README.md)
+/data/gtd/*
+!/data/gtd/README.md
